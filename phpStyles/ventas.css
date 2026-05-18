@@ -1,0 +1,748 @@
+/* =========================================================
+   VENTAS ADMIN - PAPATO GAMES
+========================================================= */
+
+.admin-alert {
+    padding: 15px 18px;
+    border-radius: 18px;
+    font-weight: 900;
+    margin-bottom: 22px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.admin-alert-ok {
+    color: #d6ffe0;
+    background: rgba(34, 197, 94, 0.16);
+    border: 1px solid rgba(34, 197, 94, 0.35);
+}
+
+.admin-alert-error {
+    color: #ffe0e5;
+    background: rgba(239, 68, 68, 0.16);
+    border: 1px solid rgba(239, 68, 68, 0.35);
+}
+
+.ventas-hero {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 26px;
+    border-radius: 26px;
+    margin-bottom: 22px;
+    box-shadow: 0 22px 60px rgba(0,0,0,0.34);
+}
+
+.pending-hero {
+    background:
+        radial-gradient(circle at top left, rgba(255,178,26,0.18), transparent 35%),
+        linear-gradient(145deg, rgba(78, 44, 10, 0.75), rgba(11,14,45,0.94));
+    border: 1px solid rgba(255,178,26,0.26);
+}
+
+.ventas-hero-icon {
+    width: 68px;
+    height: 68px;
+    border-radius: 23px;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.12);
+    color: var(--admin-yellow);
+    font-size: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ventas-hero h2 {
+    font-weight: 950;
+    margin-bottom: 5px;
+}
+
+.ventas-hero p {
+    color: var(--admin-muted);
+    margin-bottom: 0;
+    line-height: 1.55;
+}
+
+.ventas-summary {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin-bottom: 24px;
+}
+
+.venta-summary-card {
+    background: linear-gradient(145deg, rgba(11,14,45,0.96), rgba(9,11,34,0.92));
+    border: 1px solid var(--admin-border);
+    border-radius: 22px;
+    padding: 22px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 18px 48px rgba(0,0,0,0.30);
+}
+
+.venta-summary-card i {
+    width: 56px;
+    height: 56px;
+    border-radius: 18px;
+    background: rgba(255,178,26,0.16);
+    color: var(--admin-yellow);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.45rem;
+}
+
+.money-card i {
+    background: rgba(34,197,94,0.16);
+    color: #8cffaa;
+}
+
+.venta-summary-card p {
+    color: var(--admin-muted);
+    margin-bottom: 2px;
+    font-weight: 800;
+}
+
+.venta-summary-card h2 {
+    font-weight: 950;
+    margin-bottom: 0;
+}
+
+.ventas-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.venta-card {
+    background: linear-gradient(145deg, rgba(11,14,45,0.96), rgba(9,11,34,0.92));
+    border: 1px solid var(--admin-border);
+    border-radius: 26px;
+    padding: 24px;
+    box-shadow: 0 25px 70px rgba(0,0,0,0.35);
+    transition: 0.24s ease;
+}
+
+.venta-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(255,178,26,0.28);
+}
+
+.pending-card {
+    border-color: rgba(255,178,26,0.20);
+}
+
+.venta-card-header {
+    display: flex;
+    justify-content: space-between;
+    gap: 14px;
+    margin-bottom: 16px;
+}
+
+.venta-card-header h2 {
+    font-weight: 950;
+    margin-bottom: 0;
+}
+
+.venta-status {
+    height: fit-content;
+    padding: 8px 12px;
+    border-radius: 999px;
+    font-weight: 950;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.78rem;
+}
+
+.status-pending {
+    color: #ffd27a;
+    background: rgba(255,178,26,0.14);
+    border: 1px solid rgba(255,178,26,0.30);
+}
+
+.venta-client-info {
+    display: grid;
+    gap: 6px;
+    margin-bottom: 16px;
+}
+
+.venta-client-info p {
+    color: var(--admin-muted);
+    margin-bottom: 0;
+    font-weight: 750;
+    font-size: 0.88rem;
+}
+
+.venta-client-info i {
+    color: var(--admin-yellow);
+    margin-right: 6px;
+}
+
+.venta-detail-list {
+    display: grid;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.venta-detail-item {
+    padding: 13px;
+    border-radius: 17px;
+    background: rgba(255,255,255,0.055);
+    border: 1px solid rgba(255,255,255,0.10);
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.venta-detail-item strong {
+    display: block;
+    font-weight: 900;
+}
+
+.venta-detail-item span {
+    color: var(--admin-muted);
+    font-size: 0.8rem;
+    font-weight: 750;
+}
+
+.venta-detail-item b {
+    color: var(--admin-yellow);
+    white-space: nowrap;
+}
+
+.venta-total {
+    padding: 16px;
+    border-radius: 18px;
+    background: rgba(255,178,26,0.11);
+    border: 1px solid rgba(255,178,26,0.25);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px;
+}
+
+.venta-total span {
+    color: #ffd27a;
+    font-weight: 900;
+}
+
+.venta-total strong {
+    color: white;
+    font-size: 1.3rem;
+    font-weight: 950;
+}
+
+.venta-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.form-venta-accion {
+    margin: 0;
+}
+
+.btn-concluir-venta,
+.btn-cancelar-venta {
+    width: 100%;
+    border: none;
+    border-radius: 16px;
+    padding: 13px;
+    color: white;
+    font-weight: 950;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    transition: 0.22s ease;
+}
+
+.btn-concluir-venta {
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+}
+
+.btn-cancelar-venta {
+    background: rgba(239,68,68,0.18);
+    border: 1px solid rgba(239,68,68,0.35);
+    color: #ffb4b4;
+}
+
+.btn-concluir-venta:hover,
+.btn-cancelar-venta:hover {
+    transform: translateY(-2px);
+}
+
+.empty-ventas {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 60px 20px;
+    border-radius: 26px;
+    background: rgba(255,255,255,0.055);
+    border: 1px solid rgba(255,255,255,0.12);
+}
+
+.empty-ventas i {
+    color: var(--admin-yellow);
+    font-size: 3.5rem;
+    margin-bottom: 14px;
+}
+
+.empty-ventas h2 {
+    font-weight: 950;
+}
+
+.empty-ventas p {
+    color: var(--admin-muted);
+}
+
+@media (max-width: 1100px) {
+    .ventas-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .ventas-hero {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .ventas-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .venta-card-header {
+        flex-direction: column;
+    }
+
+    .venta-detail-item {
+        flex-direction: column;
+    }
+
+    .venta-actions {
+        grid-template-columns: 1fr;
+    }
+}
+/* =========================================================
+   DETALLE COMPLETO DE JUEGOS EN VENTAS
+========================================================= */
+
+.venta-detail-item-full {
+    display: grid;
+    gap: 13px;
+}
+
+.venta-game-top {
+    display: grid;
+    grid-template-columns: 86px 1fr auto;
+    gap: 14px;
+    align-items: center;
+}
+
+.venta-game-img img,
+.venta-game-no-img {
+    width: 86px;
+    height: 70px;
+    border-radius: 16px;
+    object-fit: cover;
+    border: 1px solid rgba(255,255,255,0.12);
+    background: rgba(8,11,40,0.75);
+}
+
+.venta-game-no-img {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--admin-yellow);
+    font-size: 1.6rem;
+}
+
+.venta-game-info strong {
+    font-size: 1.08rem;
+    font-weight: 950;
+    margin-bottom: 7px;
+    display: block;
+}
+
+.venta-game-info span {
+    display: block;
+    color: var(--admin-muted);
+    font-size: 0.82rem;
+    font-weight: 800;
+    margin-bottom: 4px;
+}
+
+.venta-game-info span i {
+    color: var(--admin-yellow);
+    margin-right: 5px;
+}
+
+.venta-game-top b {
+    color: var(--admin-yellow);
+    font-size: 1.06rem;
+    white-space: nowrap;
+}
+
+.venta-game-extra {
+    padding: 13px;
+    border-radius: 15px;
+    background: rgba(8, 11, 40, 0.55);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.venta-game-extra p {
+    color: #dbe0ff;
+    margin-bottom: 7px;
+    font-size: 0.85rem;
+    line-height: 1.55;
+    font-weight: 700;
+}
+
+.venta-game-extra p:last-child {
+    margin-bottom: 0;
+}
+
+.venta-game-extra i {
+    color: var(--admin-yellow);
+    margin-right: 5px;
+}
+
+@media (max-width: 650px) {
+    .venta-game-top {
+        grid-template-columns: 1fr;
+    }
+
+    .venta-game-img img,
+    .venta-game-no-img {
+        width: 100%;
+        height: 160px;
+    }
+
+    .venta-game-top b {
+        white-space: normal;
+    }
+}
+/* =========================================================
+   VENTAS COMPLETADAS / CANCELADAS + DETALLE DE JUEGOS
+========================================================= */
+
+.completed-hero {
+    background:
+        radial-gradient(circle at top left, rgba(34,197,94,0.18), transparent 35%),
+        linear-gradient(145deg, rgba(10, 78, 40, 0.62), rgba(11,14,45,0.94));
+    border: 1px solid rgba(34,197,94,0.28);
+}
+
+.cancel-hero {
+    background:
+        radial-gradient(circle at top left, rgba(239,68,68,0.18), transparent 35%),
+        linear-gradient(145deg, rgba(85, 18, 30, 0.68), rgba(11,14,45,0.94));
+    border: 1px solid rgba(239,68,68,0.28);
+}
+
+.completed-card {
+    border-color: rgba(34,197,94,0.22);
+}
+
+.canceled-card {
+    border-color: rgba(239,68,68,0.22);
+}
+
+.success-card i {
+    background: rgba(34,197,94,0.16);
+    color: #8cffaa;
+}
+
+.cancel-card i {
+    background: rgba(239,68,68,0.16);
+    color: #ffb4b4;
+}
+
+.status-success {
+    color: #8cffaa;
+    background: rgba(34,197,94,0.14);
+    border: 1px solid rgba(34,197,94,0.30);
+}
+
+.status-cancel {
+    color: #ffb4b4;
+    background: rgba(239,68,68,0.14);
+    border: 1px solid rgba(239,68,68,0.30);
+}
+
+.venta-total-cancel {
+    background: rgba(239,68,68,0.10);
+    border-color: rgba(239,68,68,0.25);
+}
+
+.venta-total-cancel span {
+    color: #ffb4b4;
+}
+
+/* Detalle completo de cada juego comprado */
+.venta-detail-item-full {
+    display: grid;
+    gap: 13px;
+}
+
+.venta-game-top {
+    display: grid;
+    grid-template-columns: 86px 1fr auto;
+    gap: 14px;
+    align-items: center;
+}
+
+.venta-game-img img,
+.venta-game-no-img {
+    width: 86px;
+    height: 70px;
+    border-radius: 16px;
+    object-fit: cover;
+    border: 1px solid rgba(255,255,255,0.12);
+    background: rgba(8,11,40,0.75);
+}
+
+.venta-game-no-img {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--admin-yellow);
+    font-size: 1.6rem;
+}
+
+.venta-game-info strong {
+    font-size: 1.08rem;
+    font-weight: 950;
+    margin-bottom: 7px;
+    display: block;
+}
+
+.venta-game-info span {
+    display: block;
+    color: var(--admin-muted);
+    font-size: 0.82rem;
+    font-weight: 800;
+    margin-bottom: 4px;
+}
+
+.venta-game-info span i {
+    color: var(--admin-yellow);
+    margin-right: 5px;
+}
+
+.venta-game-top b {
+    color: var(--admin-yellow);
+    font-size: 1.06rem;
+    white-space: nowrap;
+}
+
+.venta-game-extra {
+    padding: 13px;
+    border-radius: 15px;
+    background: rgba(8, 11, 40, 0.55);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.venta-game-extra p {
+    color: #dbe0ff;
+    margin-bottom: 7px;
+    font-size: 0.85rem;
+    line-height: 1.55;
+    font-weight: 700;
+}
+
+.venta-game-extra p:last-child {
+    margin-bottom: 0;
+}
+
+.venta-game-extra i {
+    color: var(--admin-yellow);
+    margin-right: 5px;
+}
+
+@media (max-width: 650px) {
+    .venta-game-top {
+        grid-template-columns: 1fr;
+    }
+
+    .venta-game-img img,
+    .venta-game-no-img {
+        width: 100%;
+        height: 160px;
+    }
+
+    .venta-game-top b {
+        white-space: normal;
+    }
+}
+/* =========================================================
+   HISTORIAL DE VENTAS
+========================================================= */
+
+.history-hero {
+    background:
+        radial-gradient(circle at top left, rgba(56,189,248,0.16), transparent 35%),
+        linear-gradient(145deg, rgba(12, 43, 86, 0.68), rgba(11,14,45,0.94));
+    border: 1px solid rgba(56,189,248,0.26);
+}
+
+.history-summary {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.ventas-filter-card {
+    margin-bottom: 24px;
+}
+
+.ventas-filter-form {
+    display: grid;
+    grid-template-columns: 1.2fr 220px 180px 180px auto;
+    gap: 14px;
+    align-items: end;
+}
+
+.filter-button-box {
+    display: flex;
+    align-items: end;
+}
+
+.filter-button-box button {
+    min-height: 48px;
+    width: 100%;
+    justify-content: center;
+}
+
+.history-money-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 24px;
+}
+
+.history-money-card {
+    padding: 24px;
+    border-radius: 24px;
+    background: linear-gradient(145deg, rgba(11,14,45,0.96), rgba(9,11,34,0.92));
+    border: 1px solid rgba(255,255,255,0.12);
+    box-shadow: 0 18px 48px rgba(0,0,0,0.30);
+}
+
+.history-money-card p {
+    color: var(--admin-muted);
+    font-weight: 850;
+    margin-bottom: 7px;
+}
+
+.history-money-card h2 {
+    font-weight: 950;
+    margin-bottom: 0;
+}
+
+.success-money {
+    border-color: rgba(34,197,94,0.25);
+}
+
+.success-money h2 {
+    color: #8cffaa;
+}
+
+.pending-money {
+    border-color: rgba(255,178,26,0.25);
+}
+
+.pending-money h2 {
+    color: #ffd27a;
+}
+
+.cancel-money {
+    border-color: rgba(239,68,68,0.25);
+}
+
+.cancel-money h2 {
+    color: #ffb4b4;
+}
+
+.history-timeline {
+    margin-top: 16px;
+    padding: 16px;
+    border-radius: 18px;
+    background: rgba(8,11,40,0.55);
+    border: 1px solid rgba(255,255,255,0.09);
+}
+
+.history-timeline h3 {
+    font-size: 1rem;
+    font-weight: 950;
+    margin-bottom: 14px;
+}
+
+.history-timeline h3 i {
+    color: var(--admin-yellow);
+    margin-right: 6px;
+}
+
+.timeline-item {
+    display: grid;
+    grid-template-columns: 16px 1fr;
+    gap: 10px;
+    position: relative;
+    padding-bottom: 14px;
+}
+
+.timeline-item:last-child {
+    padding-bottom: 0;
+}
+
+.timeline-item > span {
+    width: 13px;
+    height: 13px;
+    margin-top: 4px;
+    border-radius: 50%;
+    background: var(--admin-yellow);
+    box-shadow: 0 0 0 5px rgba(255,178,26,0.12);
+}
+
+.timeline-item strong {
+    color: white;
+    font-weight: 950;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.timeline-item p {
+    color: #dbe0ff;
+    font-size: 0.85rem;
+    margin-bottom: 4px;
+    line-height: 1.45;
+}
+
+.timeline-item small {
+    color: var(--admin-muted);
+    font-weight: 750;
+}
+
+@media (max-width: 1200px) {
+    .history-summary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .ventas-filter-form {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .filter-button-box {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 768px) {
+    .history-summary,
+    .history-money-grid,
+    .ventas-filter-form {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,529 @@
+/* =========================================================
+   STOCK ADMIN - PAPATO GAMES
+========================================================= */
+
+.admin-alert {
+    padding: 15px 18px;
+    border-radius: 18px;
+    font-weight: 900;
+    margin-bottom: 22px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.admin-alert-ok {
+    color: #d6ffe0;
+    background: rgba(34, 197, 94, 0.16);
+    border: 1px solid rgba(34, 197, 94, 0.35);
+}
+
+.admin-alert-error {
+    color: #ffe0e5;
+    background: rgba(239, 68, 68, 0.16);
+    border: 1px solid rgba(239, 68, 68, 0.35);
+}
+
+/* ALERTAS PRINCIPALES */
+.stock-main-alert,
+.stock-ok-alert {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 24px;
+    border-radius: 26px;
+    margin-bottom: 22px;
+    box-shadow: 0 22px 60px rgba(0,0,0,0.34);
+}
+
+.stock-main-alert {
+    background:
+        radial-gradient(circle at top left, rgba(255,178,26,0.18), transparent 35%),
+        linear-gradient(145deg, rgba(78, 44, 10, 0.75), rgba(11,14,45,0.94));
+    border: 1px solid rgba(255,178,26,0.26);
+}
+
+.stock-ok-alert {
+    background:
+        radial-gradient(circle at top left, rgba(34,197,94,0.14), transparent 35%),
+        linear-gradient(145deg, rgba(11,14,45,0.96), rgba(9,11,34,0.92));
+    border: 1px solid rgba(34,197,94,0.26);
+}
+
+.alert-icon {
+    width: 66px;
+    height: 66px;
+    border-radius: 22px;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.12);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.9rem;
+    color: var(--admin-yellow);
+    flex-shrink: 0;
+}
+
+.stock-ok-alert .alert-icon {
+    color: #8cffaa;
+}
+
+.stock-main-alert h2,
+.stock-ok-alert h2 {
+    font-weight: 950;
+    margin-bottom: 4px;
+}
+
+.stock-main-alert p,
+.stock-ok-alert p {
+    color: var(--admin-muted);
+    margin-bottom: 0;
+    line-height: 1.55;
+}
+
+.stock-main-alert strong {
+    color: var(--admin-yellow);
+}
+
+/* RESUMEN */
+.stock-summary {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+    margin-bottom: 22px;
+}
+
+.stock-summary-card {
+    background: linear-gradient(145deg, rgba(11,14,45,0.96), rgba(9,11,34,0.92));
+    border: 1px solid var(--admin-border);
+    border-radius: 22px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    box-shadow: 0 18px 48px rgba(0,0,0,0.30);
+}
+
+.stock-summary-card i {
+    width: 52px;
+    height: 52px;
+    border-radius: 17px;
+    background: rgba(255,178,26,0.16);
+    color: var(--admin-yellow);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.35rem;
+}
+
+.stock-summary-card p {
+    color: var(--admin-muted);
+    font-weight: 800;
+    margin-bottom: 2px;
+    font-size: 0.84rem;
+}
+
+.stock-summary-card h2 {
+    font-weight: 950;
+    margin-bottom: 0;
+}
+
+.stock-good i {
+    background: rgba(34,197,94,0.16);
+    color: #8cffaa;
+}
+
+.stock-low i {
+    background: rgba(255,178,26,0.16);
+    color: #ffd27a;
+}
+
+.stock-empty i {
+    background: rgba(239,68,68,0.16);
+    color: #ff9b9b;
+}
+
+.stock-inactive i {
+    background: rgba(255,255,255,0.08);
+    color: #dbe0ff;
+}
+
+/* FILTROS */
+.stock-filter-card {
+    margin-bottom: 24px;
+}
+
+.stock-filter-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 20px;
+}
+
+.stock-filter-header h2 {
+    font-weight: 950;
+    margin-bottom: 0;
+}
+
+.stock-filters {
+    display: grid;
+    grid-template-columns: 1fr 240px;
+    gap: 14px;
+}
+
+.filter-input {
+    background: rgba(8,11,40,0.95);
+    border: 1px solid rgba(255,255,255,0.13);
+    border-radius: 16px;
+    min-height: 50px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.filter-input i {
+    color: var(--admin-yellow);
+    padding: 0 16px;
+    font-size: 1.1rem;
+}
+
+.filter-input input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-weight: 700;
+    min-height: 50px;
+}
+
+.filter-input input::placeholder {
+    color: #9097ca;
+}
+
+.stock-filters select {
+    background-color: rgba(8,11,40,0.95);
+    border: 1px solid rgba(255,255,255,0.13);
+    color: white;
+    border-radius: 16px;
+    padding: 0 14px;
+    font-weight: 800;
+}
+
+/* LISTA */
+.stock-list {
+    display: grid;
+    gap: 15px;
+}
+
+.stock-item {
+    display: grid;
+    grid-template-columns: 1.5fr 150px 180px 360px;
+    gap: 16px;
+    align-items: center;
+    padding: 16px;
+    border-radius: 22px;
+    background: rgba(255,255,255,0.055);
+    border: 1px solid rgba(255,255,255,0.10);
+    transition: 0.22s ease;
+}
+
+.stock-item:hover {
+    transform: translateY(-3px);
+    border-color: rgba(255,178,26,0.28);
+    background: rgba(255,255,255,0.075);
+}
+
+.stock-game-info {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.stock-game-info img {
+    width: 86px;
+    height: 72px;
+    border-radius: 18px;
+    object-fit: cover;
+    border: 1px solid rgba(255,255,255,0.12);
+}
+
+.stock-game-info h3 {
+    font-size: 1rem;
+    font-weight: 950;
+    margin-bottom: 6px;
+}
+
+.stock-game-info p {
+    color: var(--admin-muted);
+    font-size: 0.8rem;
+    font-weight: 750;
+    margin-bottom: 3px;
+}
+
+.stock-game-info p i {
+    color: var(--admin-yellow);
+    margin-right: 5px;
+}
+
+/* ESTADO STOCK */
+.stock-status-box {
+    min-height: 92px;
+    border-radius: 20px;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    padding: 12px;
+}
+
+.stock-status-box i {
+    font-size: 1.25rem;
+}
+
+.stock-status-box strong {
+    display: block;
+    font-size: 1.6rem;
+    font-weight: 950;
+    line-height: 1;
+}
+
+.stock-status-box span {
+    font-size: 0.76rem;
+    font-weight: 900;
+}
+
+.stock-status-box.bueno {
+    color: #8cffaa;
+    background: rgba(34,197,94,0.13);
+    border: 1px solid rgba(34,197,94,0.28);
+}
+
+.stock-status-box.bajo {
+    color: #ffd27a;
+    background: rgba(255,178,26,0.13);
+    border: 1px solid rgba(255,178,26,0.28);
+}
+
+.stock-status-box.agotado {
+    color: #ffb4b4;
+    background: rgba(239,68,68,0.13);
+    border: 1px solid rgba(239,68,68,0.28);
+}
+
+.stock-status-box.inactivo {
+    color: #dbe0ff;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.14);
+}
+
+/* DATOS EXTRA */
+.stock-extra-data {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 9px;
+}
+
+.stock-extra-data div {
+    padding: 13px;
+    border-radius: 17px;
+    background: rgba(8,11,40,0.6);
+    border: 1px solid rgba(255,255,255,0.10);
+    text-align: center;
+}
+
+.stock-extra-data strong {
+    display: block;
+    font-weight: 950;
+    font-size: 0.95rem;
+}
+
+.stock-extra-data span {
+    color: var(--admin-muted);
+    font-size: 0.76rem;
+    font-weight: 850;
+}
+
+/* ACCIONES */
+.stock-actions {
+    display: grid;
+    grid-template-columns: 46px 1fr 46px;
+    gap: 9px;
+    align-items: center;
+}
+
+.stock-mini-form,
+.stock-manual-form {
+    margin: 0;
+}
+
+.btn-stock-minus,
+.btn-stock-plus {
+    width: 46px;
+    height: 46px;
+    border-radius: 15px;
+    border: none;
+    color: white;
+    font-weight: 950;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-stock-minus {
+    background: rgba(239,68,68,0.20);
+    border: 1px solid rgba(239,68,68,0.35);
+    color: #ffb4b4;
+}
+
+.btn-stock-plus {
+    background: rgba(34,197,94,0.20);
+    border: 1px solid rgba(34,197,94,0.35);
+    color: #8cffaa;
+}
+
+.btn-stock-minus:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+.stock-manual-form {
+    display: grid;
+    grid-template-columns: 80px 1fr;
+    gap: 9px;
+}
+
+.input-stock-manual {
+    width: 100%;
+    min-height: 46px;
+    border-radius: 15px;
+    border: 1px solid rgba(255,255,255,0.13);
+    background: rgba(8,11,40,0.95);
+    color: white;
+    text-align: center;
+    font-weight: 900;
+}
+
+.btn-stock-update {
+    border: none;
+    min-height: 46px;
+    border-radius: 15px;
+    background: linear-gradient(135deg, var(--admin-yellow), var(--admin-blue));
+    color: white;
+    font-weight: 900;
+    padding: 0 12px;
+}
+
+/* EMPTY */
+.empty-stock,
+.empty-filter {
+    text-align: center;
+    padding: 55px 20px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 24px;
+}
+
+.empty-stock i,
+.empty-filter i {
+    font-size: 3.5rem;
+    color: var(--admin-yellow);
+    margin-bottom: 14px;
+}
+
+.empty-stock h2,
+.empty-filter h2 {
+    font-weight: 950;
+}
+
+.empty-stock p,
+.empty-filter p {
+    color: var(--admin-muted);
+}
+
+/* RESPONSIVE */
+@media (max-width: 1350px) {
+    .stock-item {
+        grid-template-columns: 1fr 140px;
+    }
+
+    .stock-extra-data,
+    .stock-actions {
+        grid-column: 1 / -1;
+    }
+
+    .stock-actions {
+        grid-template-columns: 46px 1fr 46px;
+    }
+}
+
+@media (max-width: 1100px) {
+    .stock-summary {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .stock-main-alert,
+    .stock-ok-alert {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 768px) {
+    .stock-summary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stock-filters {
+        grid-template-columns: 1fr;
+    }
+
+    .stock-filter-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .stock-item {
+        grid-template-columns: 1fr;
+    }
+
+    .stock-status-box {
+        min-height: auto;
+    }
+
+    .stock-game-info {
+        align-items: flex-start;
+    }
+
+    .stock-actions {
+        grid-template-columns: 1fr;
+    }
+
+    .btn-stock-minus,
+    .btn-stock-plus {
+        width: 100%;
+    }
+
+    .stock-manual-form {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+    .stock-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .stock-extra-data {
+        grid-template-columns: 1fr;
+    }
+
+    .stock-game-info {
+        flex-direction: column;
+    }
+
+    .stock-game-info img {
+        width: 100%;
+        height: 160px;
+    }
+}

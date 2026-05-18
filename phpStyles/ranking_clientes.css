@@ -1,0 +1,403 @@
+/* =========================================================
+   RANKING CLIENTES - PAPATO GAMES
+========================================================= */
+
+.ranking-hero {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 28px;
+    border-radius: 28px;
+    margin-bottom: 22px;
+    background:
+        radial-gradient(circle at top left, rgba(255,178,26,0.20), transparent 35%),
+        radial-gradient(circle at bottom right, rgba(90,92,255,0.18), transparent 35%),
+        linear-gradient(145deg, rgba(76,44,12,0.72), rgba(11,14,45,0.94));
+    border: 1px solid rgba(255,178,26,0.26);
+    box-shadow: 0 24px 70px rgba(0,0,0,0.36);
+}
+
+.ranking-hero-icon {
+    width: 72px;
+    height: 72px;
+    border-radius: 24px;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.13);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--admin-yellow);
+    font-size: 2.1rem;
+    flex-shrink: 0;
+}
+
+.ranking-hero h2 {
+    font-weight: 950;
+    margin-bottom: 5px;
+}
+
+.ranking-hero p {
+    color: var(--admin-muted);
+    margin-bottom: 0;
+    line-height: 1.55;
+}
+
+.top-client-card {
+    display: grid;
+    grid-template-columns: 78px 1fr auto auto;
+    gap: 18px;
+    align-items: center;
+    padding: 24px;
+    border-radius: 28px;
+    margin-bottom: 24px;
+    background:
+        radial-gradient(circle at top left, rgba(255,215,0,0.18), transparent 35%),
+        linear-gradient(145deg, rgba(79,50,7,0.76), rgba(11,14,45,0.94));
+    border: 1px solid rgba(255,215,0,0.32);
+    box-shadow: 0 24px 70px rgba(0,0,0,0.36);
+}
+
+.top-crown {
+    width: 78px;
+    height: 78px;
+    border-radius: 26px;
+    background: linear-gradient(135deg, #f59e0b, #facc15);
+    color: #1b1300;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.4rem;
+    box-shadow: 0 16px 36px rgba(250,204,21,0.25);
+}
+
+.top-client-card h2 {
+    font-weight: 950;
+    margin-bottom: 3px;
+}
+
+.top-client-card span {
+    color: var(--admin-muted);
+    font-weight: 800;
+}
+
+.top-money {
+    padding: 15px 18px;
+    border-radius: 18px;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.12);
+}
+
+.top-money span {
+    display: block;
+    color: #ffd27a;
+    font-size: 0.78rem;
+}
+
+.top-money strong {
+    font-size: 1.3rem;
+    font-weight: 950;
+}
+
+.ranking-list {
+    display: grid;
+    gap: 22px;
+}
+
+.ranking-card {
+    display: grid;
+    grid-template-columns: 90px 1.2fr 1.4fr 1fr;
+    gap: 20px;
+    align-items: center;
+    padding: 24px;
+    border-radius: 28px;
+    background:
+        radial-gradient(circle at top left, rgba(255,178,26,0.08), transparent 35%),
+        linear-gradient(145deg, rgba(11,14,45,0.96), rgba(9,11,34,0.92));
+    border: 1px solid var(--admin-border);
+    box-shadow: 0 25px 70px rgba(0,0,0,0.35);
+    transition: 0.24s ease;
+}
+
+.ranking-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(255,178,26,0.32);
+}
+
+.ranking-pos-1 {
+    border-color: rgba(250,204,21,0.35);
+}
+
+.ranking-pos-2 {
+    border-color: rgba(203,213,225,0.30);
+}
+
+.ranking-pos-3 {
+    border-color: rgba(251,146,60,0.30);
+}
+
+.ranking-position {
+    width: 78px;
+    height: 78px;
+    border-radius: 26px;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.12);
+    display: grid;
+    place-items: center;
+    color: var(--admin-yellow);
+}
+
+.ranking-position i {
+    font-size: 1.5rem;
+    margin-bottom: -10px;
+}
+
+.ranking-position strong {
+    font-size: 1.4rem;
+    font-weight: 950;
+}
+
+.ranking-client-info {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.ranking-avatar {
+    width: 62px;
+    height: 62px;
+    border-radius: 22px;
+    background: linear-gradient(135deg, var(--admin-yellow), var(--admin-blue));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.7rem;
+    font-weight: 950;
+    color: white;
+    flex-shrink: 0;
+}
+
+.ranking-client-info h2 {
+    font-size: 1.2rem;
+    font-weight: 950;
+    margin-bottom: 5px;
+}
+
+.ranking-client-info p {
+    color: var(--admin-muted);
+    font-weight: 750;
+    margin-bottom: 7px;
+}
+
+.ranking-client-info p i {
+    color: var(--admin-yellow);
+    margin-right: 5px;
+}
+
+.ranking-client-info span {
+    display: inline-flex;
+    padding: 7px 10px;
+    border-radius: 999px;
+    font-size: 0.76rem;
+    font-weight: 950;
+    gap: 5px;
+}
+
+.nivel-oro {
+    color: #facc15;
+    background: rgba(250,204,21,0.12);
+    border: 1px solid rgba(250,204,21,0.28);
+}
+
+.nivel-plata {
+    color: #cbd5e1;
+    background: rgba(203,213,225,0.10);
+    border: 1px solid rgba(203,213,225,0.24);
+}
+
+.nivel-bronce {
+    color: #fb923c;
+    background: rgba(251,146,60,0.12);
+    border: 1px solid rgba(251,146,60,0.26);
+}
+
+.nivel-nuevo {
+    color: #93c5fd;
+    background: rgba(59,130,246,0.12);
+    border: 1px solid rgba(59,130,246,0.26);
+}
+
+.ranking-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.ranking-stats div {
+    padding: 14px;
+    border-radius: 17px;
+    background: rgba(8,11,40,0.62);
+    border: 1px solid rgba(255,255,255,0.10);
+    text-align: center;
+}
+
+.ranking-stats strong {
+    display: block;
+    font-weight: 950;
+    font-size: 0.95rem;
+}
+
+.ranking-stats span {
+    color: var(--admin-muted);
+    font-size: 0.74rem;
+    font-weight: 850;
+}
+
+.ranking-games {
+    padding: 15px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.045);
+    border: 1px solid rgba(255,255,255,0.09);
+}
+
+.ranking-games h3 {
+    font-size: 0.95rem;
+    font-weight: 950;
+    margin-bottom: 10px;
+}
+
+.ranking-games h3 i {
+    color: var(--admin-yellow);
+    margin-right: 5px;
+}
+
+.ranking-game-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.ranking-game-item:last-child {
+    border-bottom: none;
+}
+
+.ranking-game-item img,
+.ranking-no-img {
+    width: 58px;
+    height: 45px;
+    border-radius: 12px;
+    object-fit: cover;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.10);
+}
+
+.ranking-no-img {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--admin-yellow);
+}
+
+.ranking-game-item strong {
+    display: block;
+    font-weight: 950;
+    font-size: 0.86rem;
+}
+
+.ranking-game-item span,
+.sin-ranking {
+    color: var(--admin-muted);
+    font-size: 0.76rem;
+    font-weight: 750;
+    margin-bottom: 0;
+}
+
+.btn-ranking-promo {
+    grid-column: 1 / -1;
+    width: 100%;
+    text-decoration: none;
+    border-radius: 16px;
+    padding: 13px;
+    color: white;
+    font-weight: 950;
+    background: linear-gradient(135deg, var(--admin-yellow), var(--admin-blue));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    transition: 0.22s ease;
+}
+
+.btn-ranking-promo:hover {
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 16px 30px rgba(90,92,255,0.25);
+}
+
+.empty-ranking {
+    text-align: center;
+    padding: 60px 20px;
+    border-radius: 26px;
+    background: rgba(255,255,255,0.055);
+    border: 1px solid rgba(255,255,255,0.12);
+}
+
+.empty-ranking i {
+    font-size: 3.5rem;
+    color: var(--admin-yellow);
+    margin-bottom: 14px;
+}
+
+.empty-ranking h2 {
+    font-weight: 950;
+}
+
+.empty-ranking p {
+    color: var(--admin-muted);
+}
+
+@media (max-width: 1350px) {
+    .ranking-card {
+        grid-template-columns: 90px 1fr;
+    }
+
+    .ranking-stats,
+    .ranking-games,
+    .btn-ranking-promo {
+        grid-column: 1 / -1;
+    }
+
+    .top-client-card {
+        grid-template-columns: 78px 1fr;
+    }
+
+    .top-money,
+    .top-client-card .btn-admin-primary {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 768px) {
+    .ranking-hero {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .ranking-card {
+        grid-template-columns: 1fr;
+    }
+
+    .ranking-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .ranking-client-info {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .top-client-card {
+        grid-template-columns: 1fr;
+    }
+}

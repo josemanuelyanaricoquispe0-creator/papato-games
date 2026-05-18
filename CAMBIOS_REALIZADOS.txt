@@ -1,0 +1,11 @@
+CAMBIOS REALIZADOS - GAMEZONE STORE
+
+1. Se renombraron las páginas principales de .html a .php.
+2. Se actualizaron todos los enlaces internos para usar .php.
+3. Se eliminó a Jairo de la historia, FAQ y contacto.
+4. Se agregó a Jose Manuel Yanarico Quispe, Jhon Quiroz y Santiago Borqhues como fundadores.
+5. Se reescribió la historia con un estilo más épico y profesional.
+6. Se mejoró el contraste de textos en productos, historia, FAQ, contacto, carrito e inicio.
+7. Se mantuvo la misma estructura de carpetas: css, js, juegos img, logo img, pagos img, banners.
+
+OJO: Esto todavía es el frontend adaptado a PHP. El siguiente paso es conectar MySQL, login, 2FA, CRUD, carrito real, favoritos y ventas.

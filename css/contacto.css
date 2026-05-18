@@ -1,0 +1,338 @@
+:root {
+  --gz-bg-dark: #050420;
+  --gz-bg-darker: #020112;
+  --gz-accent: #ffb021;
+  --gz-accent-2: #4453ff;
+  --gz-text-light: #f8f9ff;
+}
+
+/* ===== BASE ===== */
+body {
+  background: radial-gradient(circle at top, #11163d 0, var(--gz-bg-dark) 40%, var(--gz-bg-darker) 100%);
+  color: var(--gz-text-light);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* ===== NAVBAR ===== */
+.navbar-gz {
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
+}
+
+.logo-navbar {
+  height: 44px;
+  width: auto;
+}
+
+.navbar-gz .nav-link {
+  font-weight: 500;
+  color: #e0e3ff;
+}
+
+.navbar-gz .nav-link:hover,
+.navbar-gz .nav-link.active {
+  color: var(--gz-accent);
+}
+
+.btn-whatsapp {
+  background-color: #25d366;
+  border: none;
+  color: #fff;
+  font-weight: 600;
+}
+
+.btn-whatsapp:hover {
+  background-color: #1eb257;
+}
+
+/* ===== HERO CONTACTO ===== */
+.contact-hero {
+  padding-top: 110px;
+  padding-bottom: 50px;
+}
+
+.hero-pretitle {
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  color: #9ea4ff;
+}
+
+.text-primary-gz {
+  color: var(--gz-accent);
+}
+
+.contact-hero-card {
+  background: radial-gradient(circle at top, #1c2660 0, #050420 60%);
+  border-radius: 1.4rem;
+  padding: 22px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.icon-circle {
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 176, 33, 0.12);
+  color: var(--gz-accent);
+  font-size: 1.4rem;
+}
+
+/* ===== SECCIONES ===== */
+.section-dark {
+  background: radial-gradient(circle at top, #1b214b 0, #020112 70%);
+}
+
+.section-light {
+  background: #f7f7ff;
+  color: #111;
+}
+
+.section-light h2 {
+  color: #11163d;
+}
+
+.section-light .text-secondary {
+  color: #6c6f92 !important;
+}
+
+/* ===== FUNDADORES ===== */
+.founder-card {
+  background: rgba(8, 10, 42, 0.96);
+  border-radius: 1.2rem;
+  padding: 20px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.founder-avatar {
+  width: 46px;
+  height: 46px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 176, 33, 0.18);
+  color: var(--gz-accent);
+  font-size: 1.6rem;
+}
+
+.link-ig {
+  color: #ffb7f0;
+}
+
+.link-ig:hover {
+  color: #ffe1ff;
+}
+
+/* ===== CONTACTO GENERAL ===== */
+.contact-info-card {
+  background: #ffffff;
+  border-radius: 1.2rem;
+  padding: 20px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.18);
+}
+
+.contact-badge {
+  font-size: 0.82rem;
+}
+
+.social-mini {
+  width: 38px;
+  height: 38px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  color: #fff;
+}
+
+.social-mini.fb { background-color: #1877f2; }
+.social-mini.ig { background: radial-gradient(circle at 30% 30%, #fdf497 0, #fd5949 45%, #d6249f 60%, #285aeb 100%); }
+.social-mini.yt { background-color: #ff0000; }
+.social-mini.tk { background-color: #000000; }
+
+/* ===== FORMULARIO CONTACTO ===== */
+.contact-form-card {
+  background: rgba(8, 10, 42, 0.95);
+  border-radius: 1.3rem;
+  padding: 22px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.form-control-dark,
+.form-select.form-control-dark {
+  background-color: rgba(12, 16, 58, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #f1f3ff;
+}
+
+.form-control-dark::placeholder {
+  color: #a4a6c9;
+}
+
+.form-control-dark:focus,
+.form-select.form-control-dark:focus {
+  box-shadow: 0 0 0 0.15rem rgba(255, 176, 33, 0.35);
+  border-color: rgba(255, 176, 33, 0.7);
+}
+
+/* ===== BOTÓN PRIMARY ===== */
+.btn-primary-gz {
+  background: linear-gradient(135deg, var(--gz-accent), var(--gz-accent-2));
+  border: none;
+  font-weight: 600;
+  color: #fff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+.btn-primary-gz:hover {
+  filter: brightness(1.1);
+}
+
+/* ===== FOOTER ===== */
+.footer-main {
+  background: linear-gradient(to bottom, #181a5b, #080836);
+  color: #ffffff;
+  margin-top: 0;
+}
+
+.footer-icon i {
+  font-size: 2rem;
+  color: var(--gz-accent);
+}
+
+.footer-link {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.footer-link:hover {
+  color: var(--gz-accent);
+}
+
+.logo-footer {
+  max-height: 70px;
+  width: auto;
+}
+
+.footer-divider {
+  border-color: rgba(255, 255, 255, 0.15);
+}
+
+.footer-social {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: #ffffff;
+  font-size: 1.2rem;
+  transition: background 0.2s, transform 0.2s, border-color 0.2s;
+}
+
+.footer-social:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: #ffffff;
+  transform: translateY(-3px);
+}
+
+.payment-logo {
+  height: 30px;
+  width: auto;
+  object-fit: contain;
+  background-color: #ffffff;
+  border-radius: 6px;
+  padding: 4px 6px;
+}
+
+.footer-bottom {
+  background: #2227a5;
+  color: #e3e4ff;
+}
+
+/* ===== BOTÓN FLOTANTE WHATSAPP ===== */
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 18px;
+  width: 56px;
+  height: 56px;
+  border-radius: 999px;
+  background-color: #25d366;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 1.8rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45);
+  z-index: 1050;
+  transition: transform 0.15s, box-shadow 0.15s, filter 0.15s;
+}
+
+.whatsapp-float:hover {
+  transform: translateY(-3px) scale(1.03);
+  filter: brightness(1.1);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.6);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 767.98px) {
+  .contact-hero {
+    padding-top: 90px;
+  }
+}
+
+
+/* ===== MEJORA GENERAL DE CONTRASTE ===== */
+.text-light-emphasis,
+.text-secondary,
+p.small,
+.lead,
+.card-text {
+  color: #d8ddff !important;
+}
+
+.section-light .text-secondary,
+.section-light p,
+.section-light .small {
+  color: #4c5170 !important;
+}
+
+h1, h2, h3, h4, h5, h6,
+.navbar-gz .navbar-brand,
+.navbar-gz .nav-link {
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+}
+.btn-logout-cliente {
+    background: rgba(239, 68, 68, 0.16);
+    color: #ffb4b4 !important;
+    border: 1px solid rgba(239, 68, 68, 0.35);
+    padding: 10px 16px;
+    border-radius: 12px;
+    font-weight: 900;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    transition: 0.25s ease;
+}
+
+.btn-logout-cliente:hover {
+    background: rgba(239, 68, 68, 0.28);
+    color: #ffffff !important;
+    transform: translateY(-2px);
+}
